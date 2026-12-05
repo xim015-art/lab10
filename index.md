@@ -1,5 +1,7 @@
 # ON — 2026 World Champion 🏆
 
+![ON](./on.jpg)
+
 Welcome to my ON fan page!
 
 ## About ON
